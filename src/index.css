@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 text-sm font-medium text-white rounded-lg transition-opacity hover:opacity-90 active:scale-95;
+    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #dc2626 100%);
+  }
+  .btn-secondary {
+    @apply px-4 py-2 text-sm font-medium text-slate-600 bg-white border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors;
+  }
+  .card {
+    @apply bg-white border border-slate-200 rounded-xl p-5;
+  }
+  .input {
+    @apply w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-slate-50 focus:outline-none focus:border-blue-500 focus:bg-white transition-colors;
+  }
+  .badge-todo        { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-600; }
+  .badge-in_progress { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-blue-100 text-blue-700; }
+  .badge-done        { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-green-100 text-green-700; }
+  .badge-low         { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-500; }
+  .badge-medium      { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-amber-100 text-amber-700; }
+  .badge-high        { @apply text-xs font-medium px-2 py-0.5 rounded-full bg-red-100 text-red-700; }
+}
